@@ -1,0 +1,9 @@
+/* Extra CSS custom properties for things Tailwind's dark: variant doesn't reach
+   (e.g. chart series colors, third-party widgets). Applied when <html> has no
+   'dark' class. */
+:root {
+  --chart-series-1: #5B4FE9;
+  --chart-series-2: #14C9B7;
+  --chart-series-3: #F2A93B;
+  --chart-grid: #E4E7EF;
+}

@@ -1,0 +1,7 @@
+/* Same tokens, dark values. Applied when <html class="dark"> is set. */
+.dark {
+  --chart-series-1: #8F86F5;
+  --chart-series-2: #3FE0CC;
+  --chart-series-3: #F2A93B;
+  --chart-grid: #262940;
+}
